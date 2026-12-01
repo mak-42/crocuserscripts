@@ -18,28 +18,28 @@
     var remover = () => {
         if ($("span:contains('Добавьте номер телефона')").length) {
             $('button:has(span:contains("Введите номер телефона"))').click();
-            var remover21 = () => {
-                if ($("span:contains('Отмена')").length) {
+            var remover21 = (notcheck) => {
+                if (notcheck!=true && $("span:contains('Отмена')").length) {
                     $('button:has(span:contains("Отмена"))').click();
                     $('.user-settings-header > button').click()
                 } else {
-                    setTimeout(remover21, 500);
+                    setTimeout(remover21, 800);
                 }
             }
-            remover21();
+            remover21(true);
         } else if ($("span:contains('Add a phone number')").length) {
             $('button:has(span:contains("Enter the number"))').click();
-            var remover22 = () => {
-                if ($("span:contains('Cancel')").length) {
+            var remover22 = (notcheck) => {
+                if (notcheck!=true && $("span:contains('Cancel')").length) {
                     $('button:has(span:contains("Cancel"))').click();
                     $('.user-settings-header > button').click()
                 } else {
-                    setTimeout(remover22, 500);
+                    setTimeout(remover22, 800);
                 }
             }
-            remover22();
+            remover22(true);
         } else {
-            setTimeout(remover, 500);
+            setTimeout(remover, 800);
         }
     };
     setTimeout(remover, 500);
