@@ -39,7 +39,7 @@
             }
             remover22(true);
         } else {
-            setTimeout(remover, 800);
+            setTimeout(remover, 500);
         }
     };
     setTimeout(remover, 500);
